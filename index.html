@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RhythmPulse Dance Survey</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page-wrapper">
+        <div class="container">
+            <h1>🩰 RhythmPulse Dance Survey</h1>
+            <p class="subtitle">We’d love to know your dance style and preferences!</p>
+
+            <form action="thankyou.html" method="GET">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" placeholder="Your name..." required>
+
+                <label for="age">Age:</label>
+                <input type="number" id="age" name="age" placeholder="Your age..." required>
+
+                <label for="style">Favorite Dance Style:</label>
+                <select id="style" name="style" required>
+                    <option value="">-- Select --</option>
+                    <option>Hip-hop</option>
+                    <option>Contemporary</option>
+                    <option>Ballroom</option>
+                    <option>K-pop</option>
+                    <option>Ballet</option>
+                    <option>Freestyle</option>
+                    <option>Traditional</option>
+                </select>
+
+                <label>How often do you dance per week?</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="freq" value="1-2"> 1–2 times</label>
+                    <label><input type="radio" name="freq" value="3-4"> 3–4 times</label>
+                    <label><input type="radio" name="freq" value="5+"> 5+ times</label>
+                </div>
+
+                <label>Rate your passion for dancing:</label>
+                <input type="range" min="1" max="10" name="passion" value="5">
+
+                <label for="feedback">Why do you love dancing?</label>
+                <textarea id="feedback" name="feedback" rows="4" placeholder="Your thoughts..."></textarea>
+
+                <button type="submit">Submit Response</button>
+            </form>
+
+            <footer>RhythmPulse © 2025 | Crafted with 💃 Energy</footer>
+        </div>
+    </div>
+</body>
+</html>
